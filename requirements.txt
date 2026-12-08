@@ -1,0 +1,9 @@
+# HTTP client (Telegram Bot API, panel scraping, file downloads)
+requests>=2.31.0
+
+# HTML parsing for Auto Captcha Panels / DataTables fallback
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# TOTP helper — imported at the top of the script
+pyotp>=2.9.0
